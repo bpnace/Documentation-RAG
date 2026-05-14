@@ -1,0 +1,21 @@
+{
+  "name": "documentation-rag",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Sanitized public case study for a documentation RAG assistant.",
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/validate-public-case-study.mjs",
+    "validate": "node scripts/validate-public-case-study.mjs"
+  },
+  "keywords": [
+    "ai",
+    "automation",
+    "case-study",
+    "documentation",
+    "n8n",
+    "portfolio",
+    "rag"
+  ],
+  "license": "SEE LICENSE IN LICENSE"
+}
